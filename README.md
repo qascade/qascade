@@ -1,19 +1,34 @@
-<h1 align="center">Hi 👋, I'm Shubh Karman Singh</h1>
-<h3 align="left">A Computer Science Engineer and guitar player. I used to work as a Software Engineer at LiveRamp. Now I am pursuing masters in computer science at IIT Bombay</h3>
+## Hi, I'm Shubh Karman Singh
 
-- 🔭 I built a Proof of Concept for Privacy Preserving Multiparty Data Collaboration: [dcr](https://github.com/qascade/dcr)
+I build data infrastructure with privacy built in. I spent 2.5 years at **LiveRamp**
+building differentially private data pipelines, SQL guardrails and billing for data
+clean rooms used by companies like LinkedIn and Disney.
 
-- 📝 I'm accepting PR's for my projects [dcr](https://github.com/qascade/dcr), [Yet Another Streaming Tool](https://github.com/qascade/yast).
+Now pursuing an **M.Tech in Computer Science at IIT Bombay**, working on database
+internals, differential privacy and machine learning.
 
-- 👨‍💻 All of my projects are available at [https://github.com/qascade](https://github.com/qascade)
+📄 **[Resume](https://github.com/qascade/qascade/blob/main/resume.pdf)**
 
-- 💬 Ask me about **golang, databases, differential privacy, privacy enhancing technologies**
+### Featured projects
+- **[ASOF-Joins](https://github.com/qascade/ASOF-Joins)**: ASOF JOIN for PostgreSQL 18,
+  with a native sort-merge join in the planner and executor
+- **[kyb-hgnn-collusion](https://github.com/qascade/kyb-hgnn-collusion)**: detecting
+  business-loan fraud rings with a heterogeneous graph neural network
+- **[eigenfaces-vs-fisherfaces](https://github.com/qascade/eigenfaces-vs-fisherfaces)**:
+  a from-scratch reimplementation of the classic face recognition paper, with new experiments
+- **[dcr](https://github.com/qascade/dcr)**: differentially private data clean rooms
+  on Intel SGX, my Bachelor's thesis
 
-- 📫 How to reach me **sksingh2211@gmail.com**
-[//]: # (- 📄 Know about my experiences [here](https://www.linkedin.com/in/qascade/details/featured/1635498603710/single-media-viewer?type=DOCUMENT&profileId=ACoAAC2XDjwBrlbO1kWE8OR8dZPjufa0Kes8BvY&lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_featured_details%3BOuC44eb0TACf9475jso7Lw%3D%3D) )
+### Work with
+Go · Python · Scala · C · SQL · Spark · Airflow · PostgreSQL · PyTorch · MATLAB · GCP
 
+### Ask me about
+Differential privacy, data clean rooms, query engines, Spark, machine learning
 
-- ⚡ Fun fact **I am very passionate about everything jazz, neo-soul and RnB. I have collected and completed all the AC Games...**
+### Reach me
+📫 sksingh2211@gmail.com
+
+Outside code: jazz, neo-soul and R&B on guitar.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
